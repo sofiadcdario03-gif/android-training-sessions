@@ -21,3 +21,26 @@ class MainActivity : AppCompatActivity() {
     }
 
 }
+
+fun main() {
+    val name = "Android" // string
+    val surname = "Kotlin"
+    val number = 26
+    val double = 25.5 // double
+    val float = 25.5f // float
+
+    val concate = "$name $surname"
+
+    if (number>27){
+        println("Hello $name")
+        println("Hello $surname")
+    }else{
+        println("Hello $double")
+        println("Hello $float")
+        println("Hello $concate")
+    }
+
+    println("Hello $name")
+    println("Hello $number")
+
+}
