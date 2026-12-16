@@ -17,8 +17,6 @@
             android:label="@string/app_name"
             android:theme="@style/Theme.MyFirstAndroidProject">
 
-
-
         </activity>
 
         <activity

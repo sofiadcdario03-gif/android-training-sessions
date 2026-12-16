@@ -18,29 +18,27 @@ class MainActivity : AppCompatActivity() {
         binding?.btnClick?.setOnClickListener {
             binding?.txtText?.text = "Clicked"
         }
+        main()
     }
 
-}
+    fun main() {
+        val name = "Android"  // string
+        val surname = "Kotlin"
+        var number = 25 // int
+        val double = 25.5 // double
+        val float = 25.5f // float
 
-fun main() {
-    val name = "Android" // string
-    val surname = "Kotlin"
-    val number = 26
-    val double = 25.5 // double
-    val float = 25.5f // float
+        val concate = name + " " + surname
+        number = 26
 
-    val concate = "$name $surname"
-
-    if (number>27){
-        println("Hello $name")
-        println("Hello $surname")
-    }else{
-        println("Hello $double")
-        println("Hello $float")
-        println("Hello $concate")
+        if (number < 27) {
+            println("Hello $name")
+            println("Hello $number")
+        } else if (number > 27) {
+            println("Hello $double")
+            println("Hello $float")
+        } else if (number == 27) {
+            println("Hello $concate")
+        }
     }
-
-    println("Hello $name")
-    println("Hello $number")
-
 }

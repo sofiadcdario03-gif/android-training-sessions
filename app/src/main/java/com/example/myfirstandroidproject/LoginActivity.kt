@@ -7,6 +7,7 @@ import com.example.myfirstandroidproject.databinding.ActivityLoginBinding
 
 class LoginActivity : AppCompatActivity() {
 
+    val TAG = "LoginActivity"
     var binding: ActivityLoginBinding? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
