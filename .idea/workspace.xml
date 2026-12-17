@@ -41,15 +41,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="35993039-4437-4e13-8e7e-0c99303fdff5" name="Changes" comment="counter decrease and increase">
-      <change afterPath="$PROJECT_DIR$/.idea/deviceManager.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/app/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/AndroidManifest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/example/myfirstandroidproject/activity/LoginActivity.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/example/myfirstandroidproject/activity/LoginActivity.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/example/myfirstandroidproject/activity/MainActivity.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/example/myfirstandroidproject/activity/MainActivity.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/example/myfirstandroidproject/activity/SignupActivity.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/example/myfirstandroidproject/activity/SignupActivity.kt" afterDir="false" />
-    </list>
+    <list default="true" id="35993039-4437-4e13-8e7e-0c99303fdff5" name="Changes" comment="day 4 training sharedprefs and recyclerview" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -243,7 +235,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="day 3 training logcat and counter activity" />
     <MESSAGE value="counter decrease and increase" />
-    <option name="LAST_COMMIT_MESSAGE" value="counter decrease and increase" />
+    <MESSAGE value="day 4 training sharedprefs and recyclerview" />
+    <option name="LAST_COMMIT_MESSAGE" value="day 4 training sharedprefs and recyclerview" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
