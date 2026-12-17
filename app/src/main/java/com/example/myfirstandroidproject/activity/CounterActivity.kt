@@ -21,17 +21,22 @@ class CounterActivity : AppCompatActivity() {
 
         binding?.btnCountIncrease?.setOnClickListener {
             count++
-            binding?.tvCount?.text = count.toString()
+            updateCount()
         }
 
-        binding?.btnCountIncrease?.setOnClickListener {
+        binding?.btnCountDecrease?.setOnClickListener {
             count--
-            binding?.tvCount?.text = count.toString()
+            updateCount()
         }
 
         binding?.btnReset?.setOnClickListener {
-            binding?.tvCount?.text = "0"
+            count = 0
+            updateCount()
         }
+    }
+
+    private fun updateCount() {
+        binding?.tvCount?.text = count.toString()
     }
 
 }
