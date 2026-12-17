@@ -12,26 +12,36 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MyFirstAndroidProject">
         <activity
-            android:name=".MainActivity"
-            android:exported="true"
+            android:name=".activity.MainActivity"
+            android:exported="false"
             android:label="@string/app_name"
-            android:theme="@style/Theme.MyFirstAndroidProject">
-
-        </activity>
+            android:theme="@style/Theme.MyFirstAndroidProject" />
 
         <activity
-            android:name=".LoginActivity"
+            android:name=".activity.LoginActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyFirstAndroidProject" />
+
+        <activity
+            android:name=".activity.CounterActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.MyFirstAndroidProject">
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
         </activity>
+
+        <activity
+            android:name=".activity.SignupActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyFirstAndroidProject" />
+
     </application>
 
 </manifest>

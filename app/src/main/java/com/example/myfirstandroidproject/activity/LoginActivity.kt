@@ -1,4 +1,4 @@
-package com.example.myfirstandroidproject
+package com.example.myfirstandroidproject.activity
 
 import android.content.Intent
 import android.os.Bundle
@@ -16,7 +16,16 @@ class LoginActivity : AppCompatActivity() {
         setContentView(binding?.root)
 
         binding?.btnLogin?.setOnClickListener {
-            startActivity(Intent(this, MainActivity::class.java))
+            if(binding!!.etEmail.text!!.isEmpty()){
+                binding?.etEmail!!.error = "Email is required"
+            }
+            else if(binding?.etPassword!!.text!!.isEmpty()){
+                binding?.etPassword!!.error = "Password is required"
+            }
+            else{
+                startActivity(Intent(this, MainActivity::class.java))
+            }
+
         }
     }
 }
