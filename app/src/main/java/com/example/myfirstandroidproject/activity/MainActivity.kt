@@ -3,19 +3,36 @@ package com.example.myfirstandroidproject.activity
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.example.myfirstandroidproject.databinding.ActivityMainBinding
+import android.content.SharedPreferences
+
 
 class MainActivity : AppCompatActivity() {
 
     private val TAG = "MainActivity"
-    var binding: ActivityMainBinding? = null
+    private lateinit var sharedPreferences: SharedPreferences
+    lateinit var binding: ActivityMainBinding
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding?.root)
-        binding?.txtText?.text = "Hello world"
+        val isLoggedIn = intent.getBooleanExtra("isLoggedIn", false)
 
-        binding?.btnClick?.setOnClickListener {
-            binding?.txtText?.text = "Clicked"
+        sharedPreferences = getSharedPreferences("MyPrefs", MODE_PRIVATE)
+
+        val nameSharedPreference = sharedPreferences.getString("name", "")
+        val emailSharedPreference = sharedPreferences.getString("email", "")
+        val contactSharedPreference = sharedPreferences.getString("contact", "")
+
+        binding.txtText?.text =
+            "Welcome, $nameSharedPreference!\n" +
+                    "Your Email: $emailSharedPreference\n" +
+                    "Your Contact: $contactSharedPreference\n" +
+                    "Logged In: $isLoggedIn"
+//        binding?.txtText?.text =
+//            "Welcome, $name!\nEmail: $email\nContact: $contact\nLogged In: $isLoggedIn"
+
+        binding.btnClick.setOnClickListener {
+            binding.txtText.text = "Clicked"
         }
         main()
     }

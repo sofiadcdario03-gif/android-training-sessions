@@ -4,16 +4,21 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.example.myfirstandroidproject.databinding.ActivitySignupBinding
+import android.content.SharedPreferences
 
 class SignupActivity : AppCompatActivity() {
 
     val TAG = "SignupActivity"
     var binding: ActivitySignupBinding? = null
 
+    private lateinit var sharedPreferences: SharedPreferences
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivitySignupBinding.inflate(layoutInflater)
         setContentView(binding?.root)
+
+        sharedPreferences = getSharedPreferences("MyPrefs", MODE_PRIVATE)
 
         binding?.btnSignup?.setOnClickListener {
 
@@ -36,9 +41,24 @@ class SignupActivity : AppCompatActivity() {
                 binding?.etConfirmPassword!!.error = "Passwords do not match"
             }
             else {
-                startActivity(Intent(this, LoginActivity::class.java))
-            }
 
+                // Save signup details in SharedPreferences
+                val editor = sharedPreferences.edit()
+                editor.putString("name", binding?.etFullName?.text.toString())
+                editor.putString("contact", binding?.etContact?.text.toString())
+                editor.putString("email", binding?.etEmail?.text.toString())
+                editor.apply()
+
+                val intent = Intent(this, LoginActivity::class.java)
+
+                intent.putExtra("name", binding?.etFullName?.text.toString())
+                intent.putExtra("email", binding?.etEmail?.text.toString())
+                intent.putExtra("contact", binding?.etContact?.text.toString())
+                intent.putExtra("password", binding?.etPassword?.text.toString())
+                intent.putExtra("isRegistered", true)
+
+                startActivity(intent)
+            }
         }
     }
 }
