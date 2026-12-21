@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#002147">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@drawable/contact_card"
+        android:elevation="6dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONTACT DETAILS"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#002147"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name:"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#002147"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/txtPosition"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Position:"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#002147"
+            android:background="#FFF0B3"
+            android:padding="8dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#FFC72C"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/txtAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Age:"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/txtPhoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contact Number:"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/txtCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course:"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/txtSchool"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="School:"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back to Contact List"
+        android:textColor="#002147"
+        android:backgroundTint="#FFC72C"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>
